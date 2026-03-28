@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>JavaScript Practice</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <nav>
+            <div class="logo">JS Practice ⚡</div>
+        </nav>
+
+        <!-- PROJECT 1: GREETING -->
+        <div class="section">
+            <h2>Project 1 — Greeting Machine 👋</h2>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button onclick="greetUser()">Greet Me!</button>
+            <p id="greetResult"></p>
+        </div>
+
+        <!-- PROJECT 2: CALCULATOR -->
+        <div class="section">
+            <h2>Project 2 — Simple Calculator 🧮</h2>
+            <input type="number" id="num1" placeholder="First number">
+            <input type="number" id="num2" placeholder="Second number">
+            <br><br>
+            <button onclick="calculate('+')">➕ Add</button>
+            <button onclick="calculate('-')">➖ Subtract</button>
+            <button onclick="calculate('*')">✖️ Multiply</button>
+            <button onclick="calculate('/')">➗ Divide</button>
+            <p id="calcResult"></p>
+        </div>
+
+        <!-- PROJECT 3: TO DO LIST -->
+        <div class="section">
+            <h2>Project 3 — To Do List ✅</h2>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- PROJECT 4: COLOR CHANGER -->
+        <div class="section">
+            <h2>Project 4 — Background Color Changer 🎨</h2>
+            <button onclick="changeColor('red')">🔴 Red</button>
+            <button onclick="changeColor('blue')">🔵 Blue</button>
+            <button onclick="changeColor('green')">🟢 Green</button>
+            <button onclick="changeColor('purple')">🟣 Purple</button>
+            <button onclick="changeColor('#1a1a2e')">⚫ Dark</button>
+            <button onclick="resetColor()">⬜ Reset</button>
+        </div>
+
+        <!-- PROJECT 5: COUNTDOWN TIMER -->
+        <div class="section">
+            <h2>Project 5 — Countdown Timer ⏱️</h2>
+            <input type="number" id="timerInput" placeholder="Seconds">
+            <button onclick="startTimer()">▶️ Start</button>
+            <button onclick="stopTimer()">⏹️ Stop</button>
+            <h1 id="timerDisplay">0</h1>
+        </div>
+
+        <!-- JS file always at BOTTOM of body -->
+        <script src="script.js"></script>
+
+    </body>
+</html>

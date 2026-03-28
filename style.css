@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    transition: background-color 0.5s;
+}
+
+nav {
+    background-color: #1a1a2e;
+    padding: 15px 40px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.section {
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #1a1a2e;
+}
+
+input {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-right: 10px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #e94560;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color: #1a1a2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #e94560;
+}
+
+p {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #e94560;
+}
+
+ul {
+    margin-top: 15px;
+    list-style: none;
+}
+
+ul li {
+    padding: 10px;
+    background: #f4f4f4;
+    margin: 8px 0;
+    border-radius: 8px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#timerDisplay {
+    font-size: 72px;
+    color: #1a1a2e;
+    text-align: center;
+    margin-top: 15px;
+}
